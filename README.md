@@ -1,0 +1,2 @@
+# AIcoding_laravel
+laravelを使ったAIコーディング練習用
